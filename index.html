@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aaronmar N. Dionisio — IAS Final Project Digital Portfolio</title>
+  <meta
+    name="description"
+    content="Digital Portfolio and Information Assurance & Security (IAS) Final Project of Aaronmar Navarra Dionisio — BSIT student at New Era University, Certified Cyber Security Analyst (C3SA), and Certified Blue Team Fundamentals (BTF)."
+  />
+  <meta property="og:title" content="Aaronmar N. Dionisio — IAS Digital Portfolio" />
+  <meta
+    property="og:description"
+    content="Cybersecurity certifications (C3SA, BTF), hands-on IAS labs, Southeast Asia Breach Analysis, and interactive Personal Knowledge System."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aaronmarrd.github.io/" />
+  <meta property="og:image" content="https://aaronmarrd.github.io/assets/certs/cwl-c3sa.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="#home" aria-label="Aaronmar Dionisio Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </span>
+        <span>AND // IAS PORTFOLIO</span>
+      </a>
+
+      <nav id="primary-nav" class="nav-links" aria-label="Primary Navigation">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#certifications">Certifications</a>
+        <a class="nav-link" href="#labs">IAS Labs</a>
+        <a class="nav-link" href="#pks">PKS Vault</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#resume">Resume</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="btn btn-sm btn-icon" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <span id="theme-icon" aria-hidden="true">☀️</span>
+        </button>
+        <button id="print-btn" class="btn btn-sm" type="button" title="Print or save portfolio as PDF">
+          Print / PDF
+        </button>
+        <button id="mobile-menu-btn" class="btn btn-sm btn-icon mobile-menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-status">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>BSIT 3BSIT-1 • NEW ERA UNIVERSITY • IAS FINAL PROJECT</span>
+          </div>
+          <h1 class="hero-title">Aaronmar Navarra Dionisio</h1>
+          <p class="hero-role">
+            Information Technology Student &bull; Certified Cyber Security Analyst (C3SA) &bull; Technical Assistant
+          </p>
+          <blockquote class="hero-quote">
+            “Blending code, creativity, and security-first thinking to turn everyday technical challenges into smart, resilient solutions.”
+          </blockquote>
+          <p class="hero-desc">
+            I am a third-year BS Information Technology student at <strong>New Era University (CICS)</strong> combining
+            hands-on offensive &amp; defensive cybersecurity training, system integration, database management, and live
+            technical operations. This digital portfolio presents my verified credentials, IAS laboratory work, and
+            structured Cybersecurity Personal Knowledge System.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#labs">Explore IAS Labs</a>
+            <a class="btn" href="#pks">Open PKS Vault</a>
+            <a class="btn" href="https://github.com/AaronmarrD" target="_blank" rel="noopener noreferrer">GitHub (@AaronmarrD)</a>
+            <a class="btn" href="https://www.linkedin.com/in/aaronmar-d-a4943a1a0/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn" href="mailto:aaronmardionisio@gmail.com">Email Me</a>
+          </div>
+        </div>
+
+        <aside class="card dossier-card reveal" aria-label="Identity and Telemetry Summary">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span>aaronmar@neu-cics:~$ cat profile.json</span>
+          </div>
+
+          <div class="dossier-profile">
+            <img
+              src="assets/img/avatar-aaronmar.jpg"
+              alt="Portrait of Aaronmar Navarra Dionisio"
+              class="dossier-avatar"
+              width="92"
+              height="92"
+            />
+            <div>
+              <h2 class="dossier-name">Aaronmar N. Dionisio</h2>
+              <p class="dossier-meta">Quezon City, Metro Manila, Philippines</p>
+              <div class="dossier-tags">
+                <span class="badge badge-emerald">C3SA</span>
+                <span class="badge badge-cyan">BTF</span>
+                <span class="badge badge-amber">3BSIT-1</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-tile">
+              <div class="stat-val">3 Verified</div>
+              <div class="stat-label">Security &amp; DB Certifications</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-val">6 Modules</div>
+              <div class="stat-label">IAS Knowledge Vault + Index</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-val">11 Cases</div>
+              <div class="stat-label">SEA Breach Matrix Analyzed</div>
+            </div>
+            <div class="stat-tile">
+              <div class="stat-val">182 WPM</div>
+              <div class="stat-label">Monkeytype Top 1.03% (15s)</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 01: About & Personal Information -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">01 // Identity &amp; Security Profile</div>
+          <h2 class="section-title">About Me &amp; Personal Dossier</h2>
+          <p class="section-subtitle">
+            Academic identity, cybersecurity focus areas, and complete contact dossier for my Information Assurance and Security final portfolio.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-story reveal">
+            <h3>Security Mindset Meets Systems Execution</h3>
+            <p>
+              My journey in computing began in the ICT strand at Commonwealth High School and expanded at New Era University,
+              where I focus on building reliable applications while understanding how real systems fail under attack.
+            </p>
+            <p>
+              Through CyberWarFare Labs certifications (<strong>C3SA</strong> and <strong>BTF</strong>), TryHackMe exploitation
+              labs, AWS virtualization exercises, and my IAS Personal Knowledge System, I bridge <strong>offensive awareness</strong>
+              with <strong>Blue Team defense</strong>, endpoint management (Microsoft 365 Intune), and clear technical documentation.
+            </p>
+            <strong class="mono" style="font-size: 12px; color: var(--cyan); text-transform: uppercase;">Target Cybersecurity Roles</strong>
+            <div class="role-chips">
+              <span class="badge badge-cyan">Vulnerability Assessor</span>
+              <span class="badge badge-cyan">Penetration Tester</span>
+              <span class="badge badge-emerald">Web App Pentester</span>
+              <span class="badge badge-amber">Red Team Operator</span>
+              <span class="badge badge-emerald">SOC / Security Analyst</span>
+            </div>
+          </article>
+
+          <article class="card personal-dossier reveal">
+            <h3>Personal Information</h3>
+            <div class="info-list">
+              <div class="info-row">
+                <span class="info-key">Full Name</span>
+                <span class="info-val">Aaronmar Navarra Dionisio</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Program &amp; Section</span>
+                <span class="info-val">BS Information Technology (3BSIT-1) &bull; New Era University</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Email</span>
+                <span class="info-val copy-inline">
+                  <a href="mailto:aaronmardionisio@gmail.com">aaronmardionisio@gmail.com</a>
+                  <button class="btn btn-sm" type="button" data-copy="aaronmardionisio@gmail.com">Copy</button>
+                </span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Contact Numbers</span>
+                <span class="info-val">(63) 960-210-5687 / 0921-773-5682</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Address</span>
+                <span class="info-val">62 Saint Mary St., Brgy. Payatas A, Quezon City, Metro Manila</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Religion</span>
+                <span class="info-val">Iglesia Ni Cristo &bull; Campsite, District of Quezon City</span>
+              </div>
+              <div class="info-row">
+                <span class="info-key">Sister</span>
+                <span class="info-val">Hillary Joyce Dionisio</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Certifications & Trainings -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">02 // Verified Credentials</div>
+          <h2 class="section-title">Certifications &amp; Continuous Learning</h2>
+          <p class="section-subtitle">
+            Industry-recognized cybersecurity analyst, blue-team defense, and database credentials paired with continuous UX, AI, and professional workshops.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- C3SA -->
+          <article class="card card-interactive cert-card reveal">
+            <button
+              class="cert-thumb-btn"
+              type="button"
+              data-lightbox="assets/certs/cwl-c3sa.png"
+              data-caption="CyberWarFare Labs — Certified Cyber Security Analyst (C3SA) • ID: C3SA-6addfcfd4d4fa519bed57fd0 • Issued Oct 25, 2026"
+            >
+              <img src="assets/certs/cwl-c3sa.png" alt="CyberWarFare Labs Certified Cyber Security Analyst (C3SA) certificate" loading="lazy" />
+              <span class="zoom-pill">Click to inspect</span>
+            </button>
+            <div class="cert-body">
+              <div><span class="badge badge-emerald">CyberWarFare Labs • Oct 25, 2026</span></div>
+              <h3 class="cert-title">Certified Cyber Security Analyst (C3SA)</h3>
+              <p class="cert-issuer">
+                Examination covering Windows Firewall traffic filtering, Snort IDS rule decoding, LFI/web attack detection, and post-breach threat hunting with osquery.
+              </p>
+              <div class="cert-id-box">
+                <span title="C3SA-6addfcfd4d4fa519bed57fd0">ID: C3SA-6addfcfd4d4fa519bed57fd0</span>
+                <button class="btn btn-sm" type="button" data-copy="C3SA-6addfcfd4d4fa519bed57fd0">Copy</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- BTF -->
+          <article class="card card-interactive cert-card reveal">
+            <button
+              class="cert-thumb-btn"
+              type="button"
+              data-lightbox="assets/certs/cwl-btf.png"
+              data-caption="CyberWarFare Labs — Certified Blue Team Fundamentals (BTF) • ID: BTF-6addf896b9f5a5dba8e6055b • Issued Oct 25, 2026"
+            >
+              <img src="assets/certs/cwl-btf.png" alt="CyberWarFare Labs Certified Blue Team Fundamentals (BTF) certificate" loading="lazy" />
+              <span class="zoom-pill">Click to inspect</span>
+            </button>
+            <div class="cert-body">
+              <div><span class="badge badge-cyan">CyberWarFare Labs • Oct 25, 2026</span></div>
+              <h3 class="cert-title">Certified Blue Team Fundamentals (BTF)</h3>
+              <p class="cert-issuer">
+                6-module defensive curriculum &amp; 5 investigative challenges: SOC operations, CTI, MITRE ATT&amp;CK, Cyber Kill Chain, SIEM triage, and memory/network forensics.
+              </p>
+              <div class="cert-id-box">
+                <span title="BTF-6addf896b9f5a5dba8e6055b">ID: BTF-6addf896b9f5a5dba8e6055b</span>
+                <button class="btn btn-sm" type="button" data-copy="BTF-6addf896b9f5a5dba8e6055b">Copy</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- IBM NoSQL -->
+          <article class="card card-interactive cert-card reveal">
+            <div class="ibm-banner">
+              <span class="ibm-logo">IBM COGNITIVE CLASS</span>
+              <h4>NoSQL &amp; DBaaS 101</h4>
+              <p>Cloudant, MongoDB concepts, JSON document modeling, and Database-as-a-Service architecture.</p>
+            </div>
+            <div class="cert-body">
+              <div><span class="badge badge-amber">IBM / Cognitive Class • Verified</span></div>
+              <h3 class="cert-title">NoSQL and DBaaS 101</h3>
+              <p class="cert-issuer">
+                Foundations of non-relational data stores, cloud database provisioning, and modern application data persistence.
+              </p>
+              <div class="cert-id-box">
+                <span>Cert: c40e2bb2c65543b3a2061449a72dd5a2</span>
+                <a
+                  class="btn btn-sm"
+                  href="https://courses.cognitiveclass.ai/certificates/c40e2bb2c65543b3a2061449a72dd5a2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Verify ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="card seminars-card reveal">
+          <div class="section-kicker" style="margin-bottom: 4px;">Continuous Learning</div>
+          <h3 style="margin: 0; font-family: var(--font-display); font-size: 20px; color: var(--text-strong);">
+            Seminars &amp; Trainings Attended
+          </h3>
+          <div class="seminars-list">
+            <div class="seminar-item">
+              <strong>“Mastery in Reflective Sales Practice”</strong>
+              <div class="seminar-meta">
+                <span>SRTD, New San Jose Builders, Inc. (NSJBI)</span>
+                <span class="badge badge-cyan">Sept 2026</span>
+              </div>
+            </div>
+            <div class="seminar-item">
+              <strong>“Building Client Trust Through Attachment Awareness”</strong>
+              <div class="seminar-meta">
+                <span>SRTD, New San Jose Builders, Inc. (NSJBI)</span>
+                <span class="badge badge-cyan">July 2026</span>
+              </div>
+            </div>
+            <div class="seminar-item">
+              <strong>“Microsoft AI Skills Fest &amp; Skilling Navigator Training”</strong>
+              <div class="seminar-meta">
+                <span>Microsoft</span>
+                <span class="badge badge-emerald">2026</span>
+              </div>
+            </div>
+            <div class="seminar-item">
+              <strong>“Foundations of User Experience (UX) Design”</strong>
+              <div class="seminar-meta">
+                <span>Google / Coursera</span>
+                <span class="badge badge-amber">2025</span>
+              </div>
+            </div>
+            <div class="seminar-item">
+              <strong>“Workplace Ethics, Safety &amp; Rights”</strong>
+              <div class="seminar-meta">
+                <span>Commonwealth High School</span>
+                <span class="badge">March 2023</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 03: IAS Hands-On Labs & Breach Analysis -->
+    <section id="labs" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">03 // Applied Information Assurance</div>
+          <h2 class="section-title">IAS Hands-On Labs &amp; Security Artifacts</h2>
+          <p class="section-subtitle">
+            Verified lab evidence across offensive web testing, NIST CSF governance, cloud infrastructure, PGP/GPG cryptography, defensive SIEM/Snort rules, and regional breach triage.
+          </p>
+        </div>
+
+        <!-- Primary Visual Labs -->
+        <div class="labs-grid">
+          <!-- TryHackMe DVWA -->
+          <article class="card card-interactive lab-card reveal">
+            <button
+              class="lab-thumb-btn"
+              type="button"
+              data-lightbox="assets/labs/dvwa-command-injection.jpg"
+              data-caption="TryHackMe DVWA Lab — OS Command Injection PoC (Target 10.49.146.224, Payload: 127.0.0.1 && echo &quot;Aaronmar&quot;)"
+            >
+              <img src="assets/labs/dvwa-command-injection.jpg" alt="TryHackMe DVWA Command Injection lab screenshot showing Aaronmar output" loading="lazy" />
+              <span class="zoom-pill">Inspect screenshot</span>
+            </button>
+            <div class="lab-body">
+              <div><span class="badge badge-rose">TryHackMe • Offensive Web Lab</span></div>
+              <h3>DVWA: OS Command Injection</h3>
+              <p>
+                Demonstrated unsanitized shell execution inside Damn Vulnerable Web Application (target <code>10.49.146.224</code>) via the Ping utility.
+              </p>
+              <pre class="code-snippet">127.0.0.1 &amp;&amp; echo "Aaronmar"</pre>
+              <ul class="lab-points">
+                <li>Chained ICMP ping with arbitrary shell command execution.</li>
+                <li>Remediation: strict IP allowlist validation, parameterized exec APIs, and least-privilege web service accounts.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- NIST 5 Pillars Infographic -->
+          <article class="card card-interactive lab-card reveal">
+            <button
+              class="lab-thumb-btn top-crop"
+              type="button"
+              data-lightbox="assets/labs/nist-5-pillars-infographic.png"
+              data-caption="Midterm IAS Infographic — The 5 Pillars of Cybersecurity (Identify, Protect, Detect, Respond, Recover) by Aaronmar N. Dionisio"
+            >
+              <img src="assets/labs/nist-5-pillars-infographic.png" alt="The 5 Pillars of Cybersecurity infographic created by Aaronmar N. Dionisio" loading="lazy" />
+              <span class="zoom-pill">View full infographic</span>
+            </button>
+            <div class="lab-body">
+              <div><span class="badge badge-cyan">IAS Midterm Project • Visual Guide</span></div>
+              <h3>The 5 Pillars of Cybersecurity</h3>
+              <p>
+                Original cybersecurity framework infographic translating the five NIST CSF core functions into actionable operational controls.
+              </p>
+              <ul class="lab-points">
+                <li><strong>Identify &amp; Protect:</strong> Asset inventory, MFA, encryption at rest/in transit, staff training.</li>
+                <li><strong>Detect, Respond &amp; Recover:</strong> 24/7 monitoring, IDS, breach containment, offline backup restoration.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- AWS EC2 Cloud Lab -->
+          <article class="card card-interactive lab-card reveal">
+            <button
+              class="lab-thumb-btn top-crop"
+              type="button"
+              data-lightbox="assets/labs/aws-ec2-lab.png"
+              data-caption="AWS Educate Cloud Lab #2 — Provisioned Windows Server 2019 Base EC2 Instance (i-0a378ecc0300074da, t2.micro)"
+            >
+              <img src="assets/labs/aws-ec2-lab.png" alt="AWS EC2 Lab running Windows Server 2019 Web-Server instance" loading="lazy" />
+              <span class="zoom-pill">Inspect EC2 console</span>
+            </button>
+            <div class="lab-body">
+              <div><span class="badge badge-amber">IT Elective 3 • Cloud Infrastructure</span></div>
+              <h3>AWS EC2 Virtual Machine Provisioning</h3>
+              <p>
+                Configured and launched an isolated cloud compute instance (<code>i-0a378ecc0300074da</code>, <code>t2.micro</code>) running Windows Server 2019 Base.
+              </p>
+              <ul class="lab-points">
+                <li>Applied VPC subnetting, key-pair authentication, and security group ingress rules.</li>
+                <li>Directly reinforces IAS Cloud &amp; Virtualization concepts (hypervisors, multitenancy, shared responsibility).</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Secondary Technical Labs (PGP/GPG + CWL Defensive Ops) -->
+        <div class="labs-secondary-grid">
+          <article class="card lab-card reveal">
+            <div class="lab-body">
+              <div><span class="badge badge-emerald">Applied Cryptography &amp; OPSEC</span></div>
+              <h3>GPG File Encryption &amp; PGP Email Hygiene</h3>
+              <p>
+                Practiced symmetric/asymmetric encryption workflows using <strong>GnuPG</strong> for academic file protection
+                (e.g., encrypted deliverable <code>LA-6_Dionisio_SS_Arrays1.pdf.gpg</code>) and <strong>Mailvelope v6.3.0</strong>
+                OpenPGP key pairs for institutional (<code>@neu.edu.ph</code>) and personal communications.
+              </p>
+              <ul class="lab-points">
+                <li>Verified Confidentiality &amp; Integrity guarantees via PGP armored signatures and key backups.</li>
+                <li><strong>Strict OPSEC Rule:</strong> Private <code>.asc</code> key blocks are stored exclusively offline and intentionally excluded from this public repository.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card lab-card reveal">
+            <div class="lab-body">
+              <div><span class="badge badge-cyan">Blue Team &amp; Detection Engineering</span></div>
+              <h3>CWL Defensive Operations: Snort, Firewall &amp; osquery</h3>
+              <p>
+                Completed CyberWarFare Labs exercises across Cyber Range Platform (CRP) focusing on host firewall rules,
+                network intrusion signatures, and endpoint threat hunting.
+              </p>
+              <pre class="code-snippet">alert tcp any any -&gt; any any (msg:"LFI Attack Detected"; content:"GET"; content:".php?file=")</pre>
+              <ul class="lab-points">
+                <li>Decoded Snort payload signatures to flag Local File Inclusion (LFI) probes.</li>
+                <li>Mapped Windows Firewall bidirectional filtering and post-breach <code>osquery</code> hunting to MITRE ATT&amp;CK.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Southeast Asia Breach Analysis Matrix -->
+        <article class="card breach-panel reveal">
+          <div class="breach-header">
+            <div>
+              <h3>Southeast Asia Cyber Breach Analysis Matrix (2024–2025)</h3>
+              <p>
+                Interactive case study triage from my IAS Breach Analysis activity. Filter by region or CIA Triad impact and click any row for incident details &amp; controls.
+              </p>
+            </div>
+            <div class="filter-bar" role="group" aria-label="Filter breach cases">
+              <button class="filter-btn active" type="button" data-filter="all">All (11)</button>
+              <button class="filter-btn" type="button" data-filter="ph">Philippines (7)</button>
+              <button class="filter-btn" type="button" data-filter="c">Confidentiality</button>
+              <button class="filter-btn" type="button" data-filter="i">Integrity</button>
+              <button class="filter-btn" type="button" data-filter="a">Availability</button>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="breach-table">
+              <thead>
+                <tr>
+                  <th>Case ID</th>
+                  <th>Incident Headline</th>
+                  <th>Country</th>
+                  <th>Sector</th>
+                  <th>Attack Vector</th>
+                  <th title="Confidentiality">C</th>
+                  <th title="Integrity">I</th>
+                  <th title="Availability">A</th>
+                </tr>
+              </thead>
+              <tbody id="breach-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 04: Interactive Personal Knowledge System (PKS) -->
+    <section id="pks" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">04 // Knowledge Architecture</div>
+          <h2 class="section-title">IAS Personal Knowledge System (PKS Vault)</h2>
+          <p class="section-subtitle">
+            My structured Obsidian-style cybersecurity vault converted into an interactive web browser—complete with module notes, reflections, visual diagrams, live search, and A–Z term index.
+          </p>
+        </div>
+
+        <div class="card pks-shell reveal">
+          <div class="pks-controls">
+            <div class="pks-search-wrap">
+              <span class="pks-search-icon" aria-hidden="true">🔍</span>
+              <label class="sr-only" for="pks-search">Search IAS PKS Vault</label>
+              <input
+                id="pks-search"
+                class="pks-search-input"
+                type="search"
+                placeholder="Search notes, OWASP, CASB, hypervisor, InfoStealer, SOC..."
+              />
+            </div>
+            <span class="badge badge-cyan" id="pks-status-badge">6 Core Modules + Quick Review &amp; Index</span>
+          </div>
+
+          <div id="pks-search-results" class="pks-search-results" hidden></div>
+
+          <div id="pks-tabs" class="pks-tabs" role="tablist" aria-label="PKS Modules"></div>
+
+          <div id="pks-viewer" role="tabpanel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 05: Software & IT Development Projects -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">05 // Software &amp; Systems Engineering</div>
+          <h2 class="section-title">Featured Development Projects</h2>
+          <p class="section-subtitle">
+            Academic and personal applications built with Python, TypeScript, JavaScript, SQLite, and Chrome Extension APIs—applying secure authentication, hashing, and structured data design.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card card-interactive project-card reveal">
+            <div class="project-top">
+              <span class="badge badge-cyan">SAD Capstone &bull; Chrome MV3 + Web</span>
+              <span class="mono" style="font-size: 12px; color: var(--text-dim);">2026</span>
+            </div>
+            <h3>Academic Grade Predictor &amp; Calculator</h3>
+            <p>
+              Built for New Era University students: pairs a Manifest V3 browser extension (scraping Moodle <code>college2526.neu.edu.ph</code>) with a web calculator to forecast final grades and support early academic intervention.
+            </p>
+            <div class="tech-stack">
+              <span class="badge">Chrome Manifest V3</span>
+              <span class="badge">JavaScript</span>
+              <span class="badge">Python</span>
+              <span class="badge">HTML/CSS</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-sm btn-primary" href="https://src-sage-beta.vercel.app" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+              <span class="badge">Private Repo (NEU SAD)</span>
+            </div>
+          </article>
+
+          <article class="card card-interactive project-card reveal">
+            <div class="project-top">
+              <span class="badge badge-emerald">Information Management 2</span>
+              <span class="mono" style="font-size: 12px; color: var(--text-dim);">2026</span>
+            </div>
+            <h3>HOPE — Product Management System</h3>
+            <p>
+              Full-stack inventory and product management web system created for Information Management 2, featuring structured catalog tracking, database integration, and cloud deployment on Vercel.
+            </p>
+            <div class="tech-stack">
+              <span class="badge">JavaScript</span>
+              <span class="badge">Database Design</span>
+              <span class="badge">Vercel</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-sm btn-primary" href="https://hope-product-management-system.vercel.app/" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+              <a class="btn btn-sm" href="https://github.com/AaronmarrD/HOPE---Product-Management-System" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-interactive project-card reveal">
+            <div class="project-top">
+              <span class="badge badge-amber">Midterm Exam Project</span>
+              <span class="mono" style="font-size: 12px; color: var(--text-dim);">2026</span>
+            </div>
+            <h3>NEU Library Visitor Log</h3>
+            <p>
+              TypeScript web application that logs and aggregates real-time visitor counts entering the New Era University library, improving attendance visibility and facility reporting.
+            </p>
+            <div class="tech-stack">
+              <span class="badge">TypeScript</span>
+              <span class="badge">Web App</span>
+              <span class="badge">Vercel</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-sm btn-primary" href="https://personal-project-neu-library-visito.vercel.app" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+              <a class="btn btn-sm" href="https://github.com/AaronmarrD/Personal-Project-NEU-Library-Visitor-Log" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-interactive project-card reveal">
+            <div class="project-top">
+              <span class="badge badge-cyan">ITL313-18 (SIA 2 Lab)</span>
+              <span class="mono" style="font-size: 12px; color: var(--text-dim);">3BSIT-1</span>
+            </div>
+            <h3>SIA 2 Integrated Utilities Desktop App</h3>
+            <p>
+              Multi-module Python desktop suite (with partner Layne Chester Magarro) integrating SQLite persistence, SHA-256 credential hashing via <code>hashlib</code>, SMTP notifications, REST APIs, and CSV reporting.
+            </p>
+            <div class="tech-stack">
+              <span class="badge">Python</span>
+              <span class="badge">Tkinter</span>
+              <span class="badge">SQLite</span>
+              <span class="badge">SHA-256 hashlib</span>
+              <span class="badge">REST &amp; SMTP</span>
+            </div>
+            <div class="project-links">
+              <span class="badge badge-emerald">Desktop Python Suite</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 06: Skills, Typing Telemetry, Education, Experience & References -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">06 // Capabilities &amp; Background</div>
+          <h2 class="section-title">Technical Toolkit, Education &amp; Experience</h2>
+          <p class="section-subtitle">
+            Cross-disciplinary skills spanning cybersecurity defense, software development, systems administration, live streaming technical support, and academic credentials.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-box reveal">
+            <h3>Cybersecurity &amp; IAS</h3>
+            <div class="pill-cloud">
+              <span class="badge badge-emerald">CIA Triad &amp; Risk Triage</span>
+              <span class="badge badge-emerald">Vulnerability Assessment</span>
+              <span class="badge badge-emerald">Penetration Testing Basics</span>
+              <span class="badge badge-cyan">OWASP Top 10 / DVWA</span>
+              <span class="badge badge-cyan">Snort IDS &amp; osquery</span>
+              <span class="badge badge-cyan">SOC &amp; SIEM Fundamentals</span>
+              <span class="badge badge-amber">GPG / OpenPGP</span>
+            </div>
+          </article>
+
+          <article class="card skill-box reveal">
+            <h3>Languages &amp; Web Engineering</h3>
+            <div class="pill-cloud">
+              <span class="badge badge-cyan">Java</span>
+              <span class="badge badge-cyan">C++</span>
+              <span class="badge badge-cyan">Python</span>
+              <span class="badge badge-cyan">JavaScript / TypeScript</span>
+              <span class="badge">HTML5 &amp; CSS3</span>
+              <span class="badge">Data Structures &amp; Algorithms</span>
+              <span class="badge">REST APIs &amp; Chrome MV3</span>
+            </div>
+          </article>
+
+          <article class="card skill-box reveal">
+            <h3>Systems, Cloud &amp; Databases</h3>
+            <div class="pill-cloud">
+              <span class="badge badge-emerald">Linux Basics</span>
+              <span class="badge badge-emerald">System Administration</span>
+              <span class="badge badge-emerald">Microsoft 365 Endpoints (Intune)</span>
+              <span class="badge badge-cyan">AWS EC2 &amp; Hypervisors</span>
+              <span class="badge badge-cyan">Database Management</span>
+              <span class="badge">SQLite &amp; IBM DB2 Cloud</span>
+              <span class="badge">NoSQL / DBaaS</span>
+            </div>
+          </article>
+
+          <article class="card skill-box reveal">
+            <h3>Design, Modeling &amp; Multimedia</h3>
+            <div class="pill-cloud">
+              <span class="badge badge-amber">Adobe Photoshop</span>
+              <span class="badge badge-amber">Adobe Premiere</span>
+              <span class="badge badge-amber">Adobe Illustrator</span>
+              <span class="badge">UX Design Foundations</span>
+              <span class="badge">Lucidchart &amp; Draw.io</span>
+              <span class="badge">Jaspersoft Studio</span>
+              <span class="badge">Eclipse IDE</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Monkeytype Typing Telemetry -->
+        <article class="card typing-card reveal">
+          <div class="typing-head">
+            <div>
+              <h3>Keyboard Velocity &amp; Precision (Monkeytype)</h3>
+              <p>
+                Hardware: <strong>Lanktu LT84 &amp; Ducky One 2 Skyline TKL</strong> &bull; Top <strong>1.03%</strong> Global (15s) &amp; Top <strong>3.78%</strong> Global (60s)
+              </p>
+            </div>
+            <a class="btn btn-sm" href="https://monkeytype.com/profile/Aaronmar" target="_blank" rel="noopener noreferrer">
+              Live Monkeytype Profile ↗
+            </a>
+          </div>
+          <div class="typing-metrics">
+            <div class="typing-tile">
+              <div class="mode">15 Seconds</div>
+              <div class="wpm">182 WPM</div>
+              <div class="acc">98% Accuracy • Top 1.03%</div>
+            </div>
+            <div class="typing-tile">
+              <div class="mode">60 Seconds</div>
+              <div class="wpm">133 WPM</div>
+              <div class="acc">93% Accuracy • Top 3.78%</div>
+            </div>
+            <div class="typing-tile">
+              <div class="mode">10 Words</div>
+              <div class="wpm">232 WPM</div>
+              <div class="acc">100% Accuracy</div>
+            </div>
+            <div class="typing-tile">
+              <div class="mode">100 Words</div>
+              <div class="wpm">128 WPM</div>
+              <div class="acc">98% Accuracy</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Education & Working Experiences -->
+        <div class="resume-split">
+          <article class="card timeline-card reveal">
+            <h3>Educational Qualifications</h3>
+            <div class="timeline-item">
+              <span class="badge badge-cyan">2023 – PRESENT</span>
+              <h4>Bachelor of Science in Information Technology (BSIT)</h4>
+              <p class="timeline-org">New Era University — 3BSIT-1 (CICS)</p>
+              <p>
+                <strong>Relevant Coursework:</strong> Information Assurance &amp; Security, Programming Fundamentals, Data Structures &amp; Algorithms, Object-Oriented Programming, System Integration &amp; Architecture, Systems Analysis &amp; Design, Information Management, Web &amp; Mobile App Development.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="badge badge-amber">2022 – 2023</span>
+              <h4>Senior High School (TVL Track – ICT Strand)</h4>
+              <p class="timeline-org">Commonwealth High School</p>
+              <p><strong>General Weighted Average:</strong> 90%</p>
+            </div>
+          </article>
+
+          <article class="card timeline-card reveal">
+            <h3>Working Experiences</h3>
+            <div class="timeline-item">
+              <span class="badge badge-emerald">VOLUNTARY / TECHNICAL ROLE</span>
+              <h4>Technical Support for Video Streaming (TSV)</h4>
+              <p class="timeline-org">Iglesia Ni Cristo (INC)</p>
+              <p>
+                Handled live video streaming setups, system maintenance, and real-time technical troubleshooting during events.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="badge badge-cyan">SENIOR HIGH SCHOOL WORK IMMERSION</span>
+              <h4>Work Immersion / Student Graphic Assistant</h4>
+              <p class="timeline-org">Commonwealth High School</p>
+              <p>
+                Edited graduation photographs for batchmates using Adobe Photoshop and assisted in the layout and production of the official school yearbook.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Character References -->
+        <div class="section-header" style="margin-bottom: 18px;">
+          <div class="section-kicker">Endorsements</div>
+          <h3 style="margin: 0; font-family: var(--font-display); font-size: 22px; color: var(--text-strong);">
+            Character References
+          </h3>
+        </div>
+        <div class="refs-grid">
+          <article class="card ref-card reveal">
+            <h4>Dalia L. Magsino, LPT</h4>
+            <p>Trainer, SRTD, New San Jose Builders, Inc.</p>
+            <a class="mono" style="font-size: 12.5px;" href="mailto:daliamagsino@nsjbi-sales.com.ph">daliamagsino@nsjbi-sales.com.ph</a>
+          </article>
+          <article class="card ref-card reveal">
+            <h4>Prof. Nelson Gaspar</h4>
+            <p>Instructor, College of Informatics and Computing Studies (CICS), New Era University</p>
+          </article>
+          <article class="card ref-card reveal">
+            <h4>Darryl T. Ocido</h4>
+            <p>Special Science Teacher I, Commonwealth High School</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 07: Contact Hub -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <article class="card contact-card reveal">
+          <div>
+            <div class="section-kicker" style="margin-bottom: 8px;">07 // Connect</div>
+            <h2>Let’s Connect &amp; Collaborate</h2>
+            <p>
+              Open for academic cybersecurity collaborations, IT &amp; endpoint support roles, web/software projects, and multimedia design assistance.
+            </p>
+            <div class="contact-links">
+              <a class="btn btn-primary" href="mailto:aaronmardionisio@gmail.com">Email: aaronmardionisio@gmail.com</a>
+              <a class="btn" href="tel:+639602105687">Call (63) 960-210-5687</a>
+              <a class="btn" href="https://github.com/AaronmarrD" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="btn" href="https://www.linkedin.com/in/aaronmar-d-a4943a1a0/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a class="btn" href="https://monkeytype.com/profile/Aaronmar" target="_blank" rel="noopener noreferrer">Monkeytype ↗</a>
+              <a class="btn" href="https://steamcommunity.com/id/Aaronmar/" target="_blank" rel="noopener noreferrer">Steam ↗</a>
+            </div>
+          </div>
+
+          <div class="info-list">
+            <div class="info-row">
+              <span class="info-key">Mobile 1</span>
+              <span class="info-val">(63) 960-210-5687</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">Mobile 2</span>
+              <span class="info-val">0921-773-5682</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">Location</span>
+              <span class="info-val">62 Saint Mary St., Brgy. Payatas A, Quezon City</span>
+            </div>
+            <div class="info-row">
+              <span class="info-key">Portfolio URL</span>
+              <span class="info-val mono" style="font-size: 12.5px;">aaronmarrd.github.io</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Aaronmar Navarra Dionisio</strong> &bull; BS Information Technology (3BSIT-1), New Era University</p>
+      <p>Information Assurance and Security (IAS) Final Project Digital Portfolio &bull; Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <span id="lightbox-caption" class="lightbox-caption">Artifact Preview</span>
+        <button id="lightbox-close" class="btn btn-sm" type="button" aria-label="Close preview">Close (Esc)</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="Full artifact preview" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
